@@ -1,0 +1,5 @@
+Porque empodera a la sociedad para solucionar problemáticas locales
+sin depender de grandes corporaciones; al utilizar herramientas de
+código abierto como Node.js, las iniciativas ciudadanas reducen 
+barreras de costos, evitan el control monopólico sobre los datos y
+garantizan la transparencia de las soluciones.
